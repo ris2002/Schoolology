@@ -123,3 +123,22 @@ def test_join_link_needs_the_bot_number(monkeypatch):
     assert whatsapp.chat_link("JOIN 123456") is None
     monkeypatch.setattr(config, "WHATSAPP_NUMBER", "+1 555 000 1234")
     assert whatsapp.chat_link("JOIN 123456") == "https://wa.me/15550001234?text=JOIN%20123456"
+
+
+def event(kind, **obj):
+    return {"type": kind, "data": {"object": obj}}
+
+
+def test_stripe_events_mean_the_right_thing():
+    paid = register.stripe_action(event("checkout.session.completed", client_reference_id="7", payment_status="paid",
+                                        customer="cus_1", payment_intent="pi_1", subscription=None))
+    assert paid == {"do": "paid", "user_id": 7, "customer": "cus_1", "payment_intent": "pi_1", "subscription": None}
+    # A bank debit: the session completes unpaid, then async_payment_succeeded confirms it.
+    assert register.stripe_action(event("checkout.session.completed", client_reference_id="7", payment_status="unpaid"))["do"] == "ignore"
+    assert register.stripe_action(event("checkout.session.async_payment_succeeded", client_reference_id="7",
+                                        payment_status="paid"))["do"] == "paid"
+    assert register.stripe_action(event("checkout.session.completed", payment_status="paid"))["do"] == "ignore", "no family attached"
+    assert register.stripe_action(event("charge.refunded", refunded=True, payment_intent="pi_1")) == {"do": "revoke", "payment_intent": "pi_1"}
+    assert register.stripe_action(event("charge.refunded", refunded=False, payment_intent="pi_1"))["do"] == "ignore", "partial refund keeps access"
+    assert register.stripe_action(event("customer.subscription.deleted", id="sub_1")) == {"do": "revoke", "subscription": "sub_1"}
+    assert register.stripe_action(event("invoice.created"))["do"] == "ignore"

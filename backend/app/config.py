@@ -77,7 +77,7 @@ WHATSAPP_PHONE_NUMBER_ID = os.getenv("WHATSAPP_PHONE_NUMBER_ID", "")  # the send
 WHATSAPP_VERIFY_TOKEN = os.getenv("WHATSAPP_VERIFY_TOKEN", "")    # any secret you choose; entered in Meta's webhook setup
 WHATSAPP_APP_SECRET = os.getenv("WHATSAPP_APP_SECRET", "")        # the Meta app secret, to check webhook signatures
 WHATSAPP_NUMBER = os.getenv("WHATSAPP_NUMBER", "")                # the bot's number in international form, e.g. 15551234567
-WHATSAPP_API_VERSION = os.getenv("WHATSAPP_API_VERSION", "v21.0")  # Graph API version; update when Meta retires it
+WHATSAPP_API_VERSION = os.getenv("WHATSAPP_API_VERSION", "v23.0")  # Graph API version; update when Meta retires it
 
 # Stripe: verifies the payment confirmations Stripe sends to /stripe/webhook
 STRIPE_WEBHOOK_SECRET = os.getenv("STRIPE_WEBHOOK_SECRET", "")

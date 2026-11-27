@@ -211,20 +211,45 @@ def stripe_signature_ok(payload: bytes, header: str | None, secret: str, toleran
     return any(hmac.compare_digest(expected, s) for s in signatures)
 
 
+def stripe_action(event: dict) -> dict:
+    """What a Stripe event means for the app:
+    {"do": "paid", "user_id", "customer", "payment_intent", "subscription"} when a family has paid,
+    {"do": "revoke", "payment_intent" | "subscription"} after a full refund or an ended subscription,
+    {"do": "ignore"} for anything else."""
+    kind = event.get("type")
+    obj = (event.get("data") or {}).get("object") or {}
+    if kind in ("checkout.session.completed", "checkout.session.async_payment_succeeded"):
+        ref = str(obj.get("client_reference_id") or "")
+        # Some payment methods confirm later: "completed" then says unpaid, and async_payment_succeeded follows.
+        if ref.isdigit() and obj.get("payment_status") in ("paid", "no_payment_required"):
+            return {"do": "paid", "user_id": int(ref), "customer": obj.get("customer"),
+                    "payment_intent": obj.get("payment_intent"), "subscription": obj.get("subscription")}
+    if kind == "charge.refunded" and obj.get("refunded") and obj.get("payment_intent"):
+        return {"do": "revoke", "payment_intent": obj["payment_intent"]}
+    if kind == "customer.subscription.deleted" and obj.get("id"):
+        return {"do": "revoke", "subscription": obj["id"]}
+    return {"do": "ignore"}
+
+
 @router.post("/stripe/webhook")
 async def stripe_webhook(request: Request):
     payload = await request.body()
     if not stripe_signature_ok(payload, request.headers.get("stripe-signature"), config.STRIPE_WEBHOOK_SECRET):
         raise HTTPException(400, "Bad signature")
-    event = json.loads(payload)
-    obj = (event.get("data") or {}).get("object") or {}
-    if event.get("type") == "checkout.session.completed" and obj.get("payment_status") in ("paid", "no_payment_required"):
-        ref = str(obj.get("client_reference_id") or "")
-        if ref.isdigit():
-            with session() as conn:
-                user = subscriptions.mark_paid(conn, int(ref))
-            if user and user["whatsapp_phone"]:
-                whatsapp.send_text(user["whatsapp_phone"], "Payment received, thank you! Ask me anything about your child's schoolwork.")
+    action = stripe_action(json.loads(payload))
+    if action["do"] == "paid":
+        with session() as conn:
+            user, new = subscriptions.mark_paid(conn, action["user_id"], customer=action["customer"],
+                                                payment_intent=action["payment_intent"], subscription=action["subscription"])
+        if new and user and user["whatsapp_phone"]:
+            whatsapp.send_text(user["whatsapp_phone"], "Payment received, thank you! Ask me anything about your child's schoolwork.")
+    elif action["do"] == "revoke":
+        with session() as conn:
+            user = subscriptions.revoke_payment(conn, payment_intent=action.get("payment_intent"),
+                                                subscription=action.get("subscription"))
+        if user and user["whatsapp_phone"]:
+            whatsapp.send_text(user["whatsapp_phone"], "Your Parent Insight payment has ended, so answers are paused. "
+                                                       f"To continue, pay again here: {config.PUBLIC_URL}/register")
     return {"ok": True}
 
 

@@ -1,0 +1,268 @@
+{
+  "name": "standards_based",
+  "description": "Schoology reports official grades. Performance tasks high, summatives low in Math (gap). One uploaded paper that must not change averages.",
+  "child_name": "Riley",
+  "now": "2026-10-15T16:00:00-05:00",
+  "data": {
+    "courses": [
+      {
+        "id": 1,
+        "title": "Math 8",
+        "official_grade": 81.0,
+        "official_grade_label": "B"
+      },
+      {
+        "id": 18,
+        "title": "ELA 8",
+        "official_grade": 93.0,
+        "official_grade_label": "A"
+      }
+    ],
+    "categories": [
+      {
+        "id": 2,
+        "course_id": 1,
+        "title": "Performance Tasks",
+        "kind": "homework",
+        "weight": 40
+      },
+      {
+        "id": 3,
+        "course_id": 1,
+        "title": "Summative Assessments",
+        "kind": "test",
+        "weight": 60
+      },
+      {
+        "id": 4,
+        "course_id": 1,
+        "title": "High Priority Standards",
+        "kind": "other",
+        "weight": null
+      },
+      {
+        "id": 19,
+        "course_id": 18,
+        "title": "Performance Tasks",
+        "kind": "homework",
+        "weight": 40
+      },
+      {
+        "id": 20,
+        "course_id": 18,
+        "title": "Summative Assessments",
+        "kind": "test",
+        "weight": 60
+      }
+    ],
+    "assignments": [
+      {
+        "id": 5,
+        "course_id": 1,
+        "category_id": 2,
+        "title": "Performance Task 1",
+        "due_at": "2026-09-17T23:59:00-05:00",
+        "max_points": 100,
+        "score": 95,
+        "graded_at": "2026-09-18T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 6,
+        "course_id": 1,
+        "category_id": 2,
+        "title": "Performance Task 2",
+        "due_at": "2026-09-24T23:59:00-05:00",
+        "max_points": 100,
+        "score": 92,
+        "graded_at": "2026-09-25T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 7,
+        "course_id": 1,
+        "category_id": 2,
+        "title": "Performance Task 3",
+        "due_at": "2026-10-01T23:59:00-05:00",
+        "max_points": 100,
+        "score": 98,
+        "graded_at": "2026-10-02T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 8,
+        "course_id": 1,
+        "category_id": 2,
+        "title": "Performance Task 4",
+        "due_at": "2026-10-08T23:59:00-05:00",
+        "max_points": 100,
+        "score": 90,
+        "graded_at": "2026-10-09T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 9,
+        "course_id": 1,
+        "category_id": 3,
+        "title": "Summative 1: Linear Equations",
+        "due_at": "2026-09-24T23:59:00-05:00",
+        "max_points": 100,
+        "score": 68,
+        "graded_at": "2026-09-25T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 10,
+        "course_id": 1,
+        "category_id": 3,
+        "title": "Summative 2: Systems of Equations",
+        "due_at": "2026-10-09T23:59:00-05:00",
+        "max_points": 100,
+        "score": 64,
+        "graded_at": "2026-10-10T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 11,
+        "course_id": 1,
+        "category_id": 4,
+        "title": "Standard 8.4C Check",
+        "due_at": "2026-10-06T23:59:00-05:00",
+        "max_points": 4,
+        "score": 3,
+        "graded_at": "2026-10-07T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 16,
+        "course_id": 1,
+        "category_id": null,
+        "title": "Tutoring worksheet (uploaded)",
+        "due_at": "2026-10-12T23:59:00-05:00",
+        "max_points": 20,
+        "score": 12,
+        "graded_at": "2026-10-13T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "paper"
+      },
+      {
+        "id": 21,
+        "course_id": 18,
+        "category_id": 19,
+        "title": "Argumentative Essay Draft",
+        "due_at": "2026-10-03T23:59:00-05:00",
+        "max_points": 100,
+        "score": 92,
+        "graded_at": "2026-10-04T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 22,
+        "course_id": 18,
+        "category_id": 20,
+        "title": "Summative: Informational Text",
+        "due_at": "2026-10-07T23:59:00-05:00",
+        "max_points": 100,
+        "score": 94,
+        "graded_at": "2026-10-08T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    ],
+    "lost_marks": [
+      {
+        "id": 12,
+        "assignment_id": 9,
+        "granularity": "question",
+        "question_text": "Solve 3(x - 2) = 2x + 5",
+        "student_answer": "x = 1",
+        "teacher_comment": null,
+        "points_possible": 10,
+        "points_lost": 10,
+        "topic": "Distributing negatives"
+      },
+      {
+        "id": 13,
+        "assignment_id": 9,
+        "granularity": "question",
+        "question_text": "Slope of the line through (2, 3) and (6, 11)",
+        "student_answer": "1/2",
+        "teacher_comment": null,
+        "points_possible": 10,
+        "points_lost": 8,
+        "topic": "Slope"
+      },
+      {
+        "id": 14,
+        "assignment_id": 10,
+        "granularity": "question",
+        "question_text": "Solve the system y = 2x + 1, 3x - y = 4",
+        "student_answer": "(3, 5)",
+        "teacher_comment": null,
+        "points_possible": 10,
+        "points_lost": 12,
+        "topic": "Solving systems"
+      },
+      {
+        "id": 15,
+        "assignment_id": 10,
+        "granularity": "question",
+        "question_text": "Solve -2(x + 4) = 6",
+        "student_answer": "x = -1",
+        "teacher_comment": null,
+        "points_possible": 10,
+        "points_lost": 10,
+        "topic": "Distributing negatives"
+      },
+      {
+        "id": 17,
+        "assignment_id": 16,
+        "granularity": "question",
+        "question_text": "Expand -3(2x - 5)",
+        "student_answer": "-6x - 15",
+        "teacher_comment": null,
+        "points_possible": 10,
+        "points_lost": 4,
+        "topic": "Distributing negatives"
+      }
+    ]
+  }
+}

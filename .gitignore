@@ -16,3 +16,6 @@ __pycache__/
 
 # Local tools (e.g. cloudflared for HTTPS tunnels)
 .tools/
+
+# Frozen real families for evals (child data; never commit)
+backend/evals/fixtures/private/

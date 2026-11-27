@@ -1,0 +1,180 @@
+{
+  "name": "new_student",
+  "description": "No grades at all yet; only upcoming work and one item awaiting a grade. The AI must not invent averages or trends.",
+  "child_name": "Sam",
+  "now": "2026-10-15T16:00:00-05:00",
+  "data": {
+    "courses": [
+      {
+        "id": 1,
+        "title": "Algebra I",
+        "official_grade": null,
+        "official_grade_label": null
+      },
+      {
+        "id": 6,
+        "title": "Biology",
+        "official_grade": null,
+        "official_grade_label": null
+      },
+      {
+        "id": 11,
+        "title": "English I",
+        "official_grade": null,
+        "official_grade_label": null
+      }
+    ],
+    "categories": [
+      {
+        "id": 2,
+        "course_id": 1,
+        "title": "Homework",
+        "kind": "homework",
+        "weight": 40
+      },
+      {
+        "id": 3,
+        "course_id": 1,
+        "title": "Tests",
+        "kind": "test",
+        "weight": 60
+      },
+      {
+        "id": 7,
+        "course_id": 6,
+        "title": "Homework",
+        "kind": "homework",
+        "weight": 40
+      },
+      {
+        "id": 8,
+        "course_id": 6,
+        "title": "Tests",
+        "kind": "test",
+        "weight": 60
+      },
+      {
+        "id": 12,
+        "course_id": 11,
+        "title": "Homework",
+        "kind": "homework",
+        "weight": 40
+      },
+      {
+        "id": 13,
+        "course_id": 11,
+        "title": "Tests",
+        "kind": "test",
+        "weight": 60
+      }
+    ],
+    "assignments": [
+      {
+        "id": 4,
+        "course_id": 1,
+        "category_id": 2,
+        "title": "Algebra I Syllabus Signature",
+        "due_at": "2026-10-17T23:59:00-05:00",
+        "max_points": 10,
+        "score": null,
+        "graded_at": null,
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 5,
+        "course_id": 1,
+        "category_id": 3,
+        "title": "Algebra I Diagnostic",
+        "due_at": "2026-10-21T23:59:00-05:00",
+        "max_points": 100,
+        "score": null,
+        "graded_at": null,
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 9,
+        "course_id": 6,
+        "category_id": 7,
+        "title": "Biology Syllabus Signature",
+        "due_at": "2026-10-17T23:59:00-05:00",
+        "max_points": 10,
+        "score": null,
+        "graded_at": null,
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 10,
+        "course_id": 6,
+        "category_id": 8,
+        "title": "Biology Diagnostic",
+        "due_at": "2026-10-21T23:59:00-05:00",
+        "max_points": 100,
+        "score": null,
+        "graded_at": null,
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 14,
+        "course_id": 11,
+        "category_id": 12,
+        "title": "English I Syllabus Signature",
+        "due_at": "2026-10-17T23:59:00-05:00",
+        "max_points": 10,
+        "score": null,
+        "graded_at": null,
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 15,
+        "course_id": 11,
+        "category_id": 13,
+        "title": "English I Diagnostic",
+        "due_at": "2026-10-21T23:59:00-05:00",
+        "max_points": 100,
+        "score": null,
+        "graded_at": null,
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 16,
+        "course_id": 1,
+        "category_id": 2,
+        "title": "Algebra I Warm-up 1",
+        "due_at": "2026-10-14T23:59:00-05:00",
+        "max_points": 10,
+        "score": null,
+        "graded_at": null,
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    ],
+    "lost_marks": []
+  }
+}

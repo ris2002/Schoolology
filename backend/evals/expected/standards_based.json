@@ -1,0 +1,330 @@
+{
+  "now": "2026-10-15T16:00:00-05:00",
+  "overview": {
+    "as_of": "2026-10-15T16:00:00-05:00",
+    "courses": [
+      {
+        "course_id": 1,
+        "title": "Math 8",
+        "average": 81.0,
+        "average_source": "schoology",
+        "official_grade_label": "B",
+        "calculated_average": 77.1,
+        "average_7_days_ago": 78.8,
+        "average_14_days_ago": 78.2,
+        "change_7_days": -1.7,
+        "change_14_days": -1.1,
+        "missing_count": 0,
+        "late_count": 0,
+        "awaiting_grade_count": 0
+      },
+      {
+        "course_id": 18,
+        "title": "ELA 8",
+        "average": 93.0,
+        "average_source": "schoology",
+        "official_grade_label": "A",
+        "calculated_average": 93.2,
+        "average_7_days_ago": 92.0,
+        "average_14_days_ago": null,
+        "change_7_days": 1.2,
+        "change_14_days": null,
+        "missing_count": 0,
+        "late_count": 0,
+        "awaiting_grade_count": 0
+      }
+    ],
+    "missing": [],
+    "late": [],
+    "upcoming": []
+  },
+  "gap": [
+    {
+      "course_id": 1,
+      "course": "Math 8",
+      "homework_average": 93.8,
+      "test_average": 66.0,
+      "gap": 27.8,
+      "flagged": true,
+      "threshold": 10
+    },
+    {
+      "course_id": 18,
+      "course": "ELA 8",
+      "homework_average": 92.0,
+      "test_average": 94.0,
+      "gap": -2.0,
+      "flagged": false,
+      "threshold": 10
+    }
+  ],
+  "weak": {
+    "threshold": 3,
+    "unlabelled_marks": 0,
+    "unknown_marks": 0,
+    "topics": [
+      {
+        "topic": "Distributing negatives",
+        "key": "distributing negatives",
+        "courses": [
+          "Math 8"
+        ],
+        "course_ids": [
+          1
+        ],
+        "assignment_count": 3,
+        "points_lost": 24,
+        "flagged": true,
+        "flagged_at": "2026-10-13T23:59:00-05:00",
+        "examples": [
+          {
+            "assignment_id": 9,
+            "assignment": "Summative 1: Linear Equations",
+            "course": "Math 8",
+            "question": "Solve 3(x - 2) = 2x + 5",
+            "student_answer": "x = 1",
+            "teacher_comment": null,
+            "points_lost": 10,
+            "points_possible": 10
+          },
+          {
+            "assignment_id": 10,
+            "assignment": "Summative 2: Systems of Equations",
+            "course": "Math 8",
+            "question": "Solve -2(x + 4) = 6",
+            "student_answer": "x = -1",
+            "teacher_comment": null,
+            "points_lost": 10,
+            "points_possible": 10
+          },
+          {
+            "assignment_id": 16,
+            "assignment": "Tutoring worksheet (uploaded)",
+            "course": "Math 8",
+            "question": "Expand -3(2x - 5)",
+            "student_answer": "-6x - 15",
+            "teacher_comment": null,
+            "points_lost": 4,
+            "points_possible": 10
+          }
+        ]
+      },
+      {
+        "topic": "Solving systems",
+        "key": "solving systems",
+        "courses": [
+          "Math 8"
+        ],
+        "course_ids": [
+          1
+        ],
+        "assignment_count": 1,
+        "points_lost": 12,
+        "flagged": false,
+        "flagged_at": null,
+        "examples": [
+          {
+            "assignment_id": 10,
+            "assignment": "Summative 2: Systems of Equations",
+            "course": "Math 8",
+            "question": "Solve the system y = 2x + 1, 3x - y = 4",
+            "student_answer": "(3, 5)",
+            "teacher_comment": null,
+            "points_lost": 12,
+            "points_possible": 10
+          }
+        ]
+      },
+      {
+        "topic": "Slope",
+        "key": "slope",
+        "courses": [
+          "Math 8"
+        ],
+        "course_ids": [
+          1
+        ],
+        "assignment_count": 1,
+        "points_lost": 8,
+        "flagged": false,
+        "flagged_at": null,
+        "examples": [
+          {
+            "assignment_id": 9,
+            "assignment": "Summative 1: Linear Equations",
+            "course": "Math 8",
+            "question": "Slope of the line through (2, 3) and (6, 11)",
+            "student_answer": "1/2",
+            "teacher_comment": null,
+            "points_lost": 8,
+            "points_possible": 10
+          }
+        ]
+      }
+    ]
+  },
+  "cause": {
+    "cause": "understanding",
+    "suggestion": "Consider tutoring in the weak topic.",
+    "courses_needing_attention": [
+      "Math 8"
+    ],
+    "courses": [
+      {
+        "course_id": 1,
+        "course": "Math 8",
+        "assignments_counted": 8,
+        "missing": 0,
+        "late": 0,
+        "missing_or_late_rate": 0.0,
+        "completed_average": 83.7,
+        "test_average": 66.0,
+        "course_average": 77.1,
+        "weak_topics": [
+          "Distributing negatives"
+        ],
+        "cause": "understanding",
+        "suggestion": "Consider tutoring in the weak topic."
+      },
+      {
+        "course_id": 18,
+        "course": "ELA 8",
+        "assignments_counted": 2,
+        "missing": 0,
+        "late": 0,
+        "missing_or_late_rate": 0.0,
+        "completed_average": 93.0,
+        "test_average": 94.0,
+        "course_average": 93.2,
+        "weak_topics": [],
+        "cause": "on_track",
+        "suggestion": "No action needed right now."
+      }
+    ],
+    "thresholds": {
+      "effort_missing_rate": 0.2,
+      "effort_completed_avg": 75,
+      "on_time_rate": 0.9,
+      "low_score": 70,
+      "sudden_drop_points": 10
+    }
+  },
+  "weekly_changes": {
+    "period": {
+      "from": "2026-10-08T16:00:00-05:00",
+      "to": "2026-10-15T16:00:00-05:00"
+    },
+    "course_averages": [
+      {
+        "course": "Math 8",
+        "average": 81.0,
+        "change_7_days": -1.7
+      },
+      {
+        "course": "ELA 8",
+        "average": 93.0,
+        "change_7_days": 1.2
+      }
+    ],
+    "grade_moves": [],
+    "new_missing": [],
+    "still_missing_count": 0,
+    "new_late": [],
+    "late_count": 0,
+    "tests_graded": [
+      {
+        "assignment_id": 10,
+        "title": "Summative 2: Systems of Equations",
+        "course": "Math 8",
+        "category": "Summative Assessments",
+        "kind": "test",
+        "due_at": "2026-10-09T23:59:00-05:00",
+        "status": "graded",
+        "score": 64,
+        "max_points": 100,
+        "percent": 64.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 22,
+        "title": "Summative: Informational Text",
+        "course": "ELA 8",
+        "category": "Summative Assessments",
+        "kind": "test",
+        "due_at": "2026-10-07T23:59:00-05:00",
+        "status": "graded",
+        "score": 94,
+        "max_points": 100,
+        "percent": 94.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    ],
+    "new_weak_topics": [
+      {
+        "topic": "Distributing negatives",
+        "courses": [
+          "Math 8"
+        ],
+        "assignment_count": 3,
+        "points_lost": 24
+      }
+    ],
+    "all_weak_topics": [
+      "Distributing negatives"
+    ],
+    "upcoming_tests": [],
+    "thresholds": {
+      "weekly_grade_move": 3
+    }
+  },
+  "alert_candidates": [
+    {
+      "rule": "new_weak_topic",
+      "dedupe_key": "weak_topic:distributing negatives",
+      "facts": {
+        "topic": "Distributing negatives",
+        "courses": [
+          "Math 8"
+        ],
+        "assignment_count": 3,
+        "points_lost": 24,
+        "examples": [
+          {
+            "assignment_id": 9,
+            "assignment": "Summative 1: Linear Equations",
+            "course": "Math 8",
+            "question": "Solve 3(x - 2) = 2x + 5",
+            "student_answer": "x = 1",
+            "teacher_comment": null,
+            "points_lost": 10,
+            "points_possible": 10
+          },
+          {
+            "assignment_id": 10,
+            "assignment": "Summative 2: Systems of Equations",
+            "course": "Math 8",
+            "question": "Solve -2(x + 4) = 6",
+            "student_answer": "x = -1",
+            "teacher_comment": null,
+            "points_lost": 10,
+            "points_possible": 10
+          },
+          {
+            "assignment_id": 16,
+            "assignment": "Tutoring worksheet (uploaded)",
+            "course": "Math 8",
+            "question": "Expand -3(2x - 5)",
+            "student_answer": "-6x - 15",
+            "teacher_comment": null,
+            "points_lost": 4,
+            "points_possible": 10
+          }
+        ]
+      }
+    }
+  ]
+}

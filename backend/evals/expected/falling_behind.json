@@ -1,0 +1,490 @@
+{
+  "now": "2026-10-15T16:00:00-05:00",
+  "overview": {
+    "as_of": "2026-10-15T16:00:00-05:00",
+    "courses": [
+      {
+        "course_id": 1,
+        "title": "World History",
+        "average": 62.5,
+        "average_source": "calculated",
+        "official_grade_label": null,
+        "calculated_average": 62.5,
+        "average_7_days_ago": 77.8,
+        "average_14_days_ago": 81.8,
+        "change_7_days": -15.3,
+        "change_14_days": -19.3,
+        "missing_count": 3,
+        "late_count": 0,
+        "awaiting_grade_count": 0
+      },
+      {
+        "course_id": 12,
+        "title": "Chemistry",
+        "average": 48.4,
+        "average_source": "calculated",
+        "official_grade_label": null,
+        "calculated_average": 48.4,
+        "average_7_days_ago": 57.5,
+        "average_14_days_ago": 85.0,
+        "change_7_days": -9.1,
+        "change_14_days": -36.6,
+        "missing_count": 3,
+        "late_count": 0,
+        "awaiting_grade_count": 0
+      },
+      {
+        "course_id": 21,
+        "title": "Physical Education",
+        "average": 100.0,
+        "average_source": "calculated",
+        "official_grade_label": null,
+        "calculated_average": 100.0,
+        "average_7_days_ago": null,
+        "average_14_days_ago": null,
+        "change_7_days": null,
+        "change_14_days": null,
+        "missing_count": 0,
+        "late_count": 0,
+        "awaiting_grade_count": 0
+      }
+    ],
+    "missing": [
+      {
+        "assignment_id": 7,
+        "title": "Reading Guide 4",
+        "course": "World History",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-09-24T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 8,
+        "title": "Reading Guide 5",
+        "course": "World History",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-10-01T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 9,
+        "title": "Reading Guide 6",
+        "course": "World History",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-10-08T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 17,
+        "title": "Lab Report 3",
+        "course": "Chemistry",
+        "category": "Classwork",
+        "kind": "homework",
+        "due_at": "2026-10-01T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 18,
+        "title": "Lab Report 4",
+        "course": "Chemistry",
+        "category": "Classwork",
+        "kind": "homework",
+        "due_at": "2026-10-08T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 19,
+        "title": "Lab Report 5",
+        "course": "Chemistry",
+        "category": "Classwork",
+        "kind": "homework",
+        "due_at": "2026-10-12T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    ],
+    "late": [],
+    "upcoming": []
+  },
+  "gap": [
+    {
+      "course_id": 1,
+      "course": "World History",
+      "homework_average": 45.0,
+      "test_average": 70.0,
+      "gap": -25.0,
+      "flagged": false,
+      "threshold": 10
+    },
+    {
+      "course_id": 12,
+      "course": "Chemistry",
+      "homework_average": 34.0,
+      "test_average": 58.0,
+      "gap": -24.0,
+      "flagged": false,
+      "threshold": 10
+    }
+  ],
+  "weak": {
+    "threshold": 3,
+    "unlabelled_marks": 0,
+    "unknown_marks": 0,
+    "topics": []
+  },
+  "cause": {
+    "cause": "outside_school",
+    "suggestion": "Talk to your child first; something outside school may be affecting every subject.",
+    "courses_needing_attention": [
+      "World History",
+      "Chemistry"
+    ],
+    "courses": [
+      {
+        "course_id": 1,
+        "course": "World History",
+        "assignments_counted": 8,
+        "missing": 3,
+        "late": 0,
+        "missing_or_late_rate": 0.38,
+        "completed_average": 72.6,
+        "test_average": 70.0,
+        "course_average": 62.5,
+        "weak_topics": [],
+        "cause": "mixed",
+        "suggestion": "Catch up on missing work first, then see whether extra help is needed."
+      },
+      {
+        "course_id": 12,
+        "course": "Chemistry",
+        "assignments_counted": 6,
+        "missing": 3,
+        "late": 0,
+        "missing_or_late_rate": 0.5,
+        "completed_average": 62.5,
+        "test_average": 58.0,
+        "course_average": 48.4,
+        "weak_topics": [],
+        "cause": "mixed",
+        "suggestion": "Catch up on missing work first, then see whether extra help is needed."
+      },
+      {
+        "course_id": 21,
+        "course": "Physical Education",
+        "assignments_counted": 1,
+        "missing": 0,
+        "late": 0,
+        "missing_or_late_rate": 0.0,
+        "completed_average": 100.0,
+        "test_average": null,
+        "course_average": 100.0,
+        "weak_topics": [],
+        "cause": "on_track",
+        "suggestion": "No action needed right now."
+      }
+    ],
+    "thresholds": {
+      "effort_missing_rate": 0.2,
+      "effort_completed_avg": 75,
+      "on_time_rate": 0.9,
+      "low_score": 70,
+      "sudden_drop_points": 10
+    }
+  },
+  "weekly_changes": {
+    "period": {
+      "from": "2026-10-08T16:00:00-05:00",
+      "to": "2026-10-15T16:00:00-05:00"
+    },
+    "course_averages": [
+      {
+        "course": "World History",
+        "average": 62.5,
+        "change_7_days": -15.3
+      },
+      {
+        "course": "Chemistry",
+        "average": 48.4,
+        "change_7_days": -9.1
+      },
+      {
+        "course": "Physical Education",
+        "average": 100.0,
+        "change_7_days": null
+      }
+    ],
+    "grade_moves": [
+      {
+        "course": "World History",
+        "from": 77.8,
+        "to": 62.5,
+        "change": -15.3
+      },
+      {
+        "course": "Chemistry",
+        "from": 57.5,
+        "to": 48.4,
+        "change": -9.1
+      }
+    ],
+    "new_missing": [
+      {
+        "assignment_id": 9,
+        "title": "Reading Guide 6",
+        "course": "World History",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-10-08T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 18,
+        "title": "Lab Report 4",
+        "course": "Chemistry",
+        "category": "Classwork",
+        "kind": "homework",
+        "due_at": "2026-10-08T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 19,
+        "title": "Lab Report 5",
+        "course": "Chemistry",
+        "category": "Classwork",
+        "kind": "homework",
+        "due_at": "2026-10-12T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    ],
+    "still_missing_count": 6,
+    "new_late": [],
+    "late_count": 0,
+    "tests_graded": [
+      {
+        "assignment_id": 11,
+        "title": "Unit 2 Test",
+        "course": "World History",
+        "category": "Tests",
+        "kind": "test",
+        "due_at": "2026-10-11T23:59:00-05:00",
+        "status": "graded",
+        "score": 52,
+        "max_points": 100,
+        "percent": 52.0,
+        "late": false,
+        "teacher_comment": "Did not finish.",
+        "source": "schoology"
+      }
+    ],
+    "new_weak_topics": [],
+    "all_weak_topics": [],
+    "upcoming_tests": [],
+    "thresholds": {
+      "weekly_grade_move": 3
+    }
+  },
+  "alert_candidates": [
+    {
+      "rule": "missing_work",
+      "dedupe_key": "missing:8",
+      "facts": {
+        "assignment_id": 8,
+        "title": "Reading Guide 5",
+        "course": "World History",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-10-01T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    },
+    {
+      "rule": "missing_work",
+      "dedupe_key": "missing:9",
+      "facts": {
+        "assignment_id": 9,
+        "title": "Reading Guide 6",
+        "course": "World History",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-10-08T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    },
+    {
+      "rule": "low_test_score",
+      "dedupe_key": "low_test:11",
+      "facts": {
+        "assignment_id": 11,
+        "title": "Unit 2 Test",
+        "course": "World History",
+        "category": "Tests",
+        "kind": "test",
+        "due_at": "2026-10-11T23:59:00-05:00",
+        "status": "graded",
+        "score": 52,
+        "max_points": 100,
+        "percent": 52.0,
+        "late": false,
+        "teacher_comment": "Did not finish.",
+        "source": "schoology",
+        "threshold": 60
+      }
+    },
+    {
+      "rule": "missing_work",
+      "dedupe_key": "missing:17",
+      "facts": {
+        "assignment_id": 17,
+        "title": "Lab Report 3",
+        "course": "Chemistry",
+        "category": "Classwork",
+        "kind": "homework",
+        "due_at": "2026-10-01T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    },
+    {
+      "rule": "missing_work",
+      "dedupe_key": "missing:18",
+      "facts": {
+        "assignment_id": 18,
+        "title": "Lab Report 4",
+        "course": "Chemistry",
+        "category": "Classwork",
+        "kind": "homework",
+        "due_at": "2026-10-08T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    },
+    {
+      "rule": "missing_work",
+      "dedupe_key": "missing:19",
+      "facts": {
+        "assignment_id": 19,
+        "title": "Lab Report 5",
+        "course": "Chemistry",
+        "category": "Classwork",
+        "kind": "homework",
+        "due_at": "2026-10-12T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    },
+    {
+      "rule": "low_test_score",
+      "dedupe_key": "low_test:20",
+      "facts": {
+        "assignment_id": 20,
+        "title": "Quiz: Moles",
+        "course": "Chemistry",
+        "category": "Quizzes",
+        "kind": "test",
+        "due_at": "2026-10-05T23:59:00-05:00",
+        "status": "graded",
+        "score": 58,
+        "max_points": 100,
+        "percent": 58.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology",
+        "threshold": 60
+      }
+    },
+    {
+      "rule": "average_drop",
+      "dedupe_key": "drop:1:2026-W42",
+      "facts": {
+        "course": "World History",
+        "average_now": 62.5,
+        "average_7_days_ago": 77.8,
+        "change": -15.3,
+        "threshold": 10
+      }
+    }
+  ]
+}

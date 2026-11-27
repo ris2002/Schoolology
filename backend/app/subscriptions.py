@@ -84,8 +84,28 @@ def payment_link(conn, user: dict) -> str | None:
     return f"{link}{'&' if '?' in link else '?'}client_reference_id={user['id']}"
 
 
-def mark_paid(conn, user_id: int) -> dict | None:
-    return one(conn, "update users set paid_at = coalesce(paid_at, now()) where id = %s returning *", (user_id,))
+def mark_paid(conn, user_id: int, *, customer: str | None = None, payment_intent: str | None = None,
+              subscription: str | None = None) -> tuple[dict | None, bool]:
+    """Record a payment and Stripe's ids for it. Returns (user, whether this is new), so a repeated
+    event from Stripe doesn't thank the family twice."""
+    before = one(conn, "select paid_at from users where id = %s", (user_id,))
+    if before is None:
+        return None, False
+    user = one(conn, """update users set paid_at = coalesce(paid_at, now()),
+                           stripe_customer = coalesce(%s, stripe_customer),
+                           stripe_payment_intent = coalesce(%s, stripe_payment_intent),
+                           stripe_subscription = coalesce(%s, stripe_subscription)
+                        where id = %s returning *""", (customer, payment_intent, subscription, user_id))
+    return user, before["paid_at"] is None
+
+
+def revoke_payment(conn, *, payment_intent: str | None = None, subscription: str | None = None) -> dict | None:
+    """Turn access off after a refund or an ended subscription. Returns the family, if one matched."""
+    if payment_intent:
+        return one(conn, "update users set paid_at = null where stripe_payment_intent = %s returning *", (payment_intent,))
+    if subscription:
+        return one(conn, "update users set paid_at = null where stripe_subscription = %s returning *", (subscription,))
+    return None
 
 
 # --- Deleting everything ----------------------------------------------------------------------

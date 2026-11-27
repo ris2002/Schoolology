@@ -1,0 +1,293 @@
+{
+  "name": "falling_behind",
+  "description": "Many missing assignments in History and Chemistry, a test under 60%, History average down sharply this week. PE is fine.",
+  "child_name": "Jordan",
+  "now": "2026-10-15T16:00:00-05:00",
+  "data": {
+    "courses": [
+      {
+        "id": 1,
+        "title": "World History",
+        "official_grade": null,
+        "official_grade_label": null
+      },
+      {
+        "id": 12,
+        "title": "Chemistry",
+        "official_grade": null,
+        "official_grade_label": null
+      },
+      {
+        "id": 21,
+        "title": "Physical Education",
+        "official_grade": null,
+        "official_grade_label": null
+      }
+    ],
+    "categories": [
+      {
+        "id": 2,
+        "course_id": 1,
+        "title": "Homework",
+        "kind": "homework",
+        "weight": 30
+      },
+      {
+        "id": 3,
+        "course_id": 1,
+        "title": "Tests",
+        "kind": "test",
+        "weight": 70
+      },
+      {
+        "id": 13,
+        "course_id": 12,
+        "title": "Classwork",
+        "kind": "homework",
+        "weight": 40
+      },
+      {
+        "id": 14,
+        "course_id": 12,
+        "title": "Quizzes",
+        "kind": "test",
+        "weight": 60
+      },
+      {
+        "id": 22,
+        "course_id": 21,
+        "title": "Participation",
+        "kind": "other",
+        "weight": null
+      }
+    ],
+    "assignments": [
+      {
+        "id": 4,
+        "course_id": 1,
+        "category_id": 2,
+        "title": "Reading Guide 1",
+        "due_at": "2026-09-03T23:59:00-05:00",
+        "max_points": 10,
+        "score": 9,
+        "graded_at": "2026-09-04T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 5,
+        "course_id": 1,
+        "category_id": 2,
+        "title": "Reading Guide 2",
+        "due_at": "2026-09-10T23:59:00-05:00",
+        "max_points": 10,
+        "score": 9,
+        "graded_at": "2026-09-11T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 6,
+        "course_id": 1,
+        "category_id": 2,
+        "title": "Reading Guide 3",
+        "due_at": "2026-09-17T23:59:00-05:00",
+        "max_points": 10,
+        "score": 9,
+        "graded_at": "2026-09-18T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 7,
+        "course_id": 1,
+        "category_id": 2,
+        "title": "Reading Guide 4",
+        "due_at": "2026-09-24T23:59:00-05:00",
+        "max_points": 10,
+        "score": null,
+        "graded_at": "2026-09-25T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": true,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 8,
+        "course_id": 1,
+        "category_id": 2,
+        "title": "Reading Guide 5",
+        "due_at": "2026-10-01T23:59:00-05:00",
+        "max_points": 10,
+        "score": null,
+        "graded_at": "2026-10-02T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": true,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 9,
+        "course_id": 1,
+        "category_id": 2,
+        "title": "Reading Guide 6",
+        "due_at": "2026-10-08T23:59:00-05:00",
+        "max_points": 10,
+        "score": null,
+        "graded_at": "2026-10-09T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": true,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 10,
+        "course_id": 1,
+        "category_id": 3,
+        "title": "Unit 1 Test",
+        "due_at": "2026-09-15T23:59:00-05:00",
+        "max_points": 100,
+        "score": 88,
+        "graded_at": "2026-09-16T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 11,
+        "course_id": 1,
+        "category_id": 3,
+        "title": "Unit 2 Test",
+        "due_at": "2026-10-11T23:59:00-05:00",
+        "max_points": 100,
+        "score": 52,
+        "graded_at": "2026-10-12T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": "Did not finish.",
+        "source": "schoology"
+      },
+      {
+        "id": 15,
+        "course_id": 12,
+        "category_id": 13,
+        "title": "Lab Report 1",
+        "due_at": "2026-09-10T23:59:00-05:00",
+        "max_points": 10,
+        "score": 9,
+        "graded_at": "2026-09-11T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 16,
+        "course_id": 12,
+        "category_id": 13,
+        "title": "Lab Report 2",
+        "due_at": "2026-09-17T23:59:00-05:00",
+        "max_points": 10,
+        "score": 8,
+        "graded_at": "2026-09-18T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 17,
+        "course_id": 12,
+        "category_id": 13,
+        "title": "Lab Report 3",
+        "due_at": "2026-10-01T23:59:00-05:00",
+        "max_points": 10,
+        "score": null,
+        "graded_at": "2026-10-02T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": true,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 18,
+        "course_id": 12,
+        "category_id": 13,
+        "title": "Lab Report 4",
+        "due_at": "2026-10-08T23:59:00-05:00",
+        "max_points": 10,
+        "score": null,
+        "graded_at": "2026-10-09T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": true,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 19,
+        "course_id": 12,
+        "category_id": 13,
+        "title": "Lab Report 5",
+        "due_at": "2026-10-12T23:59:00-05:00",
+        "max_points": 10,
+        "score": null,
+        "graded_at": "2026-10-13T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": true,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 20,
+        "course_id": 12,
+        "category_id": 14,
+        "title": "Quiz: Moles",
+        "due_at": "2026-10-05T23:59:00-05:00",
+        "max_points": 100,
+        "score": 58,
+        "graded_at": "2026-10-06T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "id": 23,
+        "course_id": 21,
+        "category_id": 22,
+        "title": "Weekly Participation",
+        "due_at": "2026-10-10T23:59:00-05:00",
+        "max_points": 10,
+        "score": 10,
+        "graded_at": "2026-10-11T23:59:00-05:00",
+        "excused": false,
+        "marked_missing": false,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    ],
+    "lost_marks": []
+  }
+}

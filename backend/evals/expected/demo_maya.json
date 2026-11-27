@@ -1,0 +1,1065 @@
+{
+  "now": "2026-10-15T16:00:00-05:00",
+  "overview": {
+    "as_of": "2026-10-15T16:00:00-05:00",
+    "courses": [
+      {
+        "course_id": 1,
+        "title": "Math 7",
+        "average": 75.4,
+        "average_source": "calculated",
+        "official_grade_label": null,
+        "calculated_average": 75.4,
+        "average_7_days_ago": 76.8,
+        "average_14_days_ago": 78.3,
+        "change_7_days": -1.4,
+        "change_14_days": -2.9,
+        "missing_count": 0,
+        "late_count": 0,
+        "awaiting_grade_count": 1
+      },
+      {
+        "course_id": 4,
+        "title": "English Language Arts 7",
+        "average": 77.1,
+        "average_source": "calculated",
+        "official_grade_label": null,
+        "calculated_average": 77.1,
+        "average_7_days_ago": 80.5,
+        "average_14_days_ago": 82.7,
+        "change_7_days": -3.4,
+        "change_14_days": -5.6,
+        "missing_count": 4,
+        "late_count": 1,
+        "awaiting_grade_count": 2
+      },
+      {
+        "course_id": 7,
+        "title": "Science 7",
+        "average": 93.1,
+        "average_source": "calculated",
+        "official_grade_label": null,
+        "calculated_average": 93.1,
+        "average_7_days_ago": 92.6,
+        "average_14_days_ago": 91.9,
+        "change_7_days": 0.5,
+        "change_14_days": 1.2,
+        "missing_count": 0,
+        "late_count": 0,
+        "awaiting_grade_count": 1
+      },
+      {
+        "course_id": 10,
+        "title": "Social Studies 7",
+        "average": 84.8,
+        "average_source": "calculated",
+        "official_grade_label": null,
+        "calculated_average": 84.8,
+        "average_7_days_ago": 84.4,
+        "average_14_days_ago": 85.1,
+        "change_7_days": 0.4,
+        "change_14_days": -0.3,
+        "missing_count": 0,
+        "late_count": 1,
+        "awaiting_grade_count": 1
+      }
+    ],
+    "missing": [
+      {
+        "assignment_id": 20,
+        "title": "Reading Response Week 2",
+        "course": "English Language Arts 7",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-09-16T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 22,
+        "title": "Reading Response Week 4",
+        "course": "English Language Arts 7",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-09-30T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 23,
+        "title": "Reading Response Week 5",
+        "course": "English Language Arts 7",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-10-07T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 29,
+        "title": "Vocabulary Week 5",
+        "course": "English Language Arts 7",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-10-07T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    ],
+    "late": [
+      {
+        "assignment_id": 27,
+        "title": "Vocabulary Week 3",
+        "course": "English Language Arts 7",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-09-23T23:59:00-05:00",
+        "status": "graded",
+        "score": 8,
+        "max_points": 10,
+        "percent": 80.0,
+        "late": true,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 40,
+        "title": "Map Work Week 4",
+        "course": "Social Studies 7",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-09-29T23:59:00-05:00",
+        "status": "graded",
+        "score": 8,
+        "max_points": 10,
+        "percent": 80.0,
+        "late": true,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    ],
+    "upcoming": [
+      {
+        "assignment_id": 72,
+        "title": "Quiz 4: Percent",
+        "course": "Math 7",
+        "category": "Tests and Quizzes",
+        "kind": "test",
+        "due_at": "2026-10-18T23:59:00-05:00",
+        "status": "upcoming",
+        "score": null,
+        "max_points": 100,
+        "percent": null,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 73,
+        "title": "Reading Response",
+        "course": "English Language Arts 7",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-10-17T23:59:00-05:00",
+        "status": "upcoming",
+        "score": null,
+        "max_points": 10,
+        "percent": null,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 74,
+        "title": "Test: Energy Flow",
+        "course": "Science 7",
+        "category": "Tests",
+        "kind": "test",
+        "due_at": "2026-10-20T23:59:00-05:00",
+        "status": "upcoming",
+        "score": null,
+        "max_points": 100,
+        "percent": null,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    ]
+  },
+  "gap": [
+    {
+      "course_id": 1,
+      "course": "Math 7",
+      "homework_average": 94.0,
+      "test_average": 63.0,
+      "gap": 31.0,
+      "flagged": true,
+      "threshold": 10
+    },
+    {
+      "course_id": 4,
+      "course": "English Language Arts 7",
+      "homework_average": 54.0,
+      "test_average": 87.0,
+      "gap": -33.0,
+      "flagged": false,
+      "threshold": 10
+    },
+    {
+      "course_id": 7,
+      "course": "Science 7",
+      "homework_average": 94.0,
+      "test_average": 92.5,
+      "gap": 1.5,
+      "flagged": false,
+      "threshold": 10
+    },
+    {
+      "course_id": 10,
+      "course": "Social Studies 7",
+      "homework_average": 86.0,
+      "test_average": 84.0,
+      "gap": 2.0,
+      "flagged": false,
+      "threshold": 10
+    }
+  ],
+  "weak": {
+    "threshold": 3,
+    "unlabelled_marks": 0,
+    "unknown_marks": 0,
+    "topics": [
+      {
+        "topic": "Adding fractions",
+        "key": "adding fractions",
+        "courses": [
+          "Math 7"
+        ],
+        "course_ids": [
+          1
+        ],
+        "assignment_count": 3,
+        "points_lost": 45,
+        "flagged": true,
+        "flagged_at": "2026-10-04T23:59:00-05:00",
+        "examples": [
+          {
+            "assignment_id": 43,
+            "assignment": "Quiz 1: Adding and Subtracting Fractions",
+            "course": "Math 7",
+            "question": "2/3 + 1/4 = ?",
+            "student_answer": "3/7",
+            "teacher_comment": "Find a common denominator first.",
+            "points_lost": 15,
+            "points_possible": 15
+          },
+          {
+            "assignment_id": 46,
+            "assignment": "Unit 2 Test: Rational Numbers",
+            "course": "Math 7",
+            "question": "2/3 + 1/4 = ?",
+            "student_answer": "3/7",
+            "teacher_comment": "Find a common denominator first.",
+            "points_lost": 15,
+            "points_possible": 15
+          },
+          {
+            "assignment_id": 53,
+            "assignment": "Quiz 3: Multiplying and Dividing Fractions",
+            "course": "Math 7",
+            "question": "2/3 + 1/4 = ?",
+            "student_answer": "3/7",
+            "teacher_comment": "Find a common denominator first.",
+            "points_lost": 15,
+            "points_possible": 15
+          }
+        ]
+      },
+      {
+        "topic": "Dividing fractions",
+        "key": "dividing fractions",
+        "courses": [
+          "Math 7"
+        ],
+        "course_ids": [
+          1
+        ],
+        "assignment_count": 3,
+        "points_lost": 45,
+        "flagged": true,
+        "flagged_at": "2026-10-13T23:59:00-05:00",
+        "examples": [
+          {
+            "assignment_id": 46,
+            "assignment": "Unit 2 Test: Rational Numbers",
+            "course": "Math 7",
+            "question": "3/4 ÷ 1/2 = ?",
+            "student_answer": "3/8",
+            "teacher_comment": "Keep, change, flip: multiply by the reciprocal.",
+            "points_lost": 15,
+            "points_possible": 15
+          },
+          {
+            "assignment_id": 53,
+            "assignment": "Quiz 3: Multiplying and Dividing Fractions",
+            "course": "Math 7",
+            "question": "3/4 ÷ 1/2 = ?",
+            "student_answer": "3/8",
+            "teacher_comment": "Keep, change, flip: multiply by the reciprocal.",
+            "points_lost": 15,
+            "points_possible": 15
+          },
+          {
+            "assignment_id": 57,
+            "assignment": "Unit 3 Test: Proportional Relationships",
+            "course": "Math 7",
+            "question": "3/4 ÷ 1/2 = ?",
+            "student_answer": "3/8",
+            "teacher_comment": "Keep, change, flip: multiply by the reciprocal.",
+            "points_lost": 15,
+            "points_possible": 15
+          }
+        ]
+      },
+      {
+        "topic": "Fraction word problems",
+        "key": "fraction word problems",
+        "courses": [
+          "Math 7"
+        ],
+        "course_ids": [
+          1
+        ],
+        "assignment_count": 3,
+        "points_lost": 30,
+        "flagged": true,
+        "flagged_at": "2026-10-13T23:59:00-05:00",
+        "examples": [
+          {
+            "assignment_id": 50,
+            "assignment": "Quiz 2: Ratios",
+            "course": "Math 7",
+            "question": "A recipe uses 2/3 cup of flour per batch. How much for 4 1/2 batches?",
+            "student_answer": "6 2/3",
+            "teacher_comment": "Convert the mixed number first.",
+            "points_lost": 10,
+            "points_possible": 15
+          },
+          {
+            "assignment_id": 53,
+            "assignment": "Quiz 3: Multiplying and Dividing Fractions",
+            "course": "Math 7",
+            "question": "A recipe uses 2/3 cup of flour per batch. How much for 4 1/2 batches?",
+            "student_answer": "6 2/3",
+            "teacher_comment": "Convert the mixed number first.",
+            "points_lost": 10,
+            "points_possible": 15
+          },
+          {
+            "assignment_id": 57,
+            "assignment": "Unit 3 Test: Proportional Relationships",
+            "course": "Math 7",
+            "question": "A recipe uses 2/3 cup of flour per batch. How much for 4 1/2 batches?",
+            "student_answer": "6 2/3",
+            "teacher_comment": "Convert the mixed number first.",
+            "points_lost": 10,
+            "points_possible": 15
+          }
+        ]
+      },
+      {
+        "topic": "Unit rates",
+        "key": "unit rates",
+        "courses": [
+          "Math 7"
+        ],
+        "course_ids": [
+          1
+        ],
+        "assignment_count": 2,
+        "points_lost": 30,
+        "flagged": false,
+        "flagged_at": null,
+        "examples": [
+          {
+            "assignment_id": 50,
+            "assignment": "Quiz 2: Ratios",
+            "course": "Math 7",
+            "question": "$4.80 for 6 apples. What is the unit price?",
+            "student_answer": "$1.25",
+            "teacher_comment": null,
+            "points_lost": 15,
+            "points_possible": 15
+          },
+          {
+            "assignment_id": 57,
+            "assignment": "Unit 3 Test: Proportional Relationships",
+            "course": "Math 7",
+            "question": "$4.80 for 6 apples. What is the unit price?",
+            "student_answer": "$1.25",
+            "teacher_comment": null,
+            "points_lost": 15,
+            "points_possible": 15
+          }
+        ]
+      },
+      {
+        "topic": "Ratios",
+        "key": "ratios",
+        "courses": [
+          "Math 7"
+        ],
+        "course_ids": [
+          1
+        ],
+        "assignment_count": 2,
+        "points_lost": 20,
+        "flagged": false,
+        "flagged_at": null,
+        "examples": [
+          {
+            "assignment_id": 46,
+            "assignment": "Unit 2 Test: Rational Numbers",
+            "course": "Math 7",
+            "question": "Write 12:18 in simplest form.",
+            "student_answer": "6:9",
+            "teacher_comment": "Divide by the greatest common factor.",
+            "points_lost": 10,
+            "points_possible": 15
+          },
+          {
+            "assignment_id": 57,
+            "assignment": "Unit 3 Test: Proportional Relationships",
+            "course": "Math 7",
+            "question": "Write 12:18 in simplest form.",
+            "student_answer": "6:9",
+            "teacher_comment": "Divide by the greatest common factor.",
+            "points_lost": 10,
+            "points_possible": 15
+          }
+        ]
+      },
+      {
+        "topic": "Texas geography",
+        "key": "texas geography",
+        "courses": [
+          "Social Studies 7"
+        ],
+        "course_ids": [
+          10
+        ],
+        "assignment_count": 1,
+        "points_lost": 16,
+        "flagged": false,
+        "flagged_at": null,
+        "examples": [
+          {
+            "assignment_id": 70,
+            "assignment": "Test: Texas Geography",
+            "course": "Social Studies 7",
+            "question": "Test: Texas Geography",
+            "student_answer": null,
+            "teacher_comment": "Review the major river systems.",
+            "points_lost": 16,
+            "points_possible": 100
+          }
+        ]
+      },
+      {
+        "topic": "Negative numbers",
+        "key": "negative numbers",
+        "courses": [
+          "Math 7"
+        ],
+        "course_ids": [
+          1
+        ],
+        "assignment_count": 1,
+        "points_lost": 15,
+        "flagged": false,
+        "flagged_at": null,
+        "examples": [
+          {
+            "assignment_id": 43,
+            "assignment": "Quiz 1: Adding and Subtracting Fractions",
+            "course": "Math 7",
+            "question": "-7 + 4 = ?",
+            "student_answer": "-11",
+            "teacher_comment": "Check the signs.",
+            "points_lost": 15,
+            "points_possible": 15
+          }
+        ]
+      },
+      {
+        "topic": "Theme and central idea",
+        "key": "theme and central idea",
+        "courses": [
+          "English Language Arts 7"
+        ],
+        "course_ids": [
+          4
+        ],
+        "assignment_count": 1,
+        "points_lost": 14,
+        "flagged": false,
+        "flagged_at": null,
+        "examples": [
+          {
+            "assignment_id": 62,
+            "assignment": "Unit Test: Theme and Central Idea",
+            "course": "English Language Arts 7",
+            "question": "Unit Test: Theme and Central Idea",
+            "student_answer": null,
+            "teacher_comment": null,
+            "points_lost": 14,
+            "points_possible": 100
+          }
+        ]
+      },
+      {
+        "topic": "Figurative language",
+        "key": "figurative language",
+        "courses": [
+          "English Language Arts 7"
+        ],
+        "course_ids": [
+          4
+        ],
+        "assignment_count": 1,
+        "points_lost": 12,
+        "flagged": false,
+        "flagged_at": null,
+        "examples": [
+          {
+            "assignment_id": 64,
+            "assignment": "Quiz: Figurative Language",
+            "course": "English Language Arts 7",
+            "question": "Quiz: Figurative Language",
+            "student_answer": null,
+            "teacher_comment": "Strong analysis.",
+            "points_lost": 12,
+            "points_possible": 100
+          }
+        ]
+      },
+      {
+        "topic": "Cells and organisms",
+        "key": "cells and organisms",
+        "courses": [
+          "Science 7"
+        ],
+        "course_ids": [
+          7
+        ],
+        "assignment_count": 1,
+        "points_lost": 9,
+        "flagged": false,
+        "flagged_at": null,
+        "examples": [
+          {
+            "assignment_id": 66,
+            "assignment": "Test: Cells and Organisms",
+            "course": "Science 7",
+            "question": "Test: Cells and Organisms",
+            "student_answer": null,
+            "teacher_comment": null,
+            "points_lost": 9,
+            "points_possible": 100
+          }
+        ]
+      },
+      {
+        "topic": "Ecosystems",
+        "key": "ecosystems",
+        "courses": [
+          "Science 7"
+        ],
+        "course_ids": [
+          7
+        ],
+        "assignment_count": 1,
+        "points_lost": 6,
+        "flagged": false,
+        "flagged_at": null,
+        "examples": [
+          {
+            "assignment_id": 68,
+            "assignment": "Quiz: Ecosystems",
+            "course": "Science 7",
+            "question": "Quiz: Ecosystems",
+            "student_answer": null,
+            "teacher_comment": null,
+            "points_lost": 6,
+            "points_possible": 100
+          }
+        ]
+      }
+    ]
+  },
+  "cause": {
+    "cause": "understanding",
+    "suggestion": "Consider tutoring in the weak topic.",
+    "courses_needing_attention": [
+      "Math 7",
+      "English Language Arts 7"
+    ],
+    "courses": [
+      {
+        "course_id": 1,
+        "course": "Math 7",
+        "assignments_counted": 10,
+        "missing": 0,
+        "late": 0,
+        "missing_or_late_rate": 0.0,
+        "completed_average": 65.8,
+        "test_average": 63.0,
+        "course_average": 75.4,
+        "weak_topics": [
+          "Adding fractions",
+          "Dividing fractions",
+          "Fraction word problems"
+        ],
+        "cause": "understanding",
+        "suggestion": "Consider tutoring in the weak topic."
+      },
+      {
+        "course_id": 4,
+        "course": "English Language Arts 7",
+        "assignments_counted": 12,
+        "missing": 4,
+        "late": 1,
+        "missing_or_late_rate": 0.42,
+        "completed_average": 87.7,
+        "test_average": 87.0,
+        "course_average": 77.1,
+        "weak_topics": [],
+        "cause": "effort",
+        "suggestion": "Help your child get organised and turn work in on time."
+      },
+      {
+        "course_id": 7,
+        "course": "Science 7",
+        "assignments_counted": 7,
+        "missing": 0,
+        "late": 0,
+        "missing_or_late_rate": 0.0,
+        "completed_average": 92.8,
+        "test_average": 92.5,
+        "course_average": 93.1,
+        "weak_topics": [],
+        "cause": "on_track",
+        "suggestion": "No action needed right now."
+      },
+      {
+        "course_id": 10,
+        "course": "Social Studies 7",
+        "assignments_counted": 6,
+        "missing": 0,
+        "late": 1,
+        "missing_or_late_rate": 0.17,
+        "completed_average": 84.7,
+        "test_average": 84.0,
+        "course_average": 84.8,
+        "weak_topics": [],
+        "cause": "on_track",
+        "suggestion": "No action needed right now."
+      }
+    ],
+    "thresholds": {
+      "effort_missing_rate": 0.2,
+      "effort_completed_avg": 75,
+      "on_time_rate": 0.9,
+      "low_score": 70,
+      "sudden_drop_points": 10
+    }
+  },
+  "weekly_changes": {
+    "period": {
+      "from": "2026-10-08T16:00:00-05:00",
+      "to": "2026-10-15T16:00:00-05:00"
+    },
+    "course_averages": [
+      {
+        "course": "Math 7",
+        "average": 75.4,
+        "change_7_days": -1.4
+      },
+      {
+        "course": "English Language Arts 7",
+        "average": 77.1,
+        "change_7_days": -3.4
+      },
+      {
+        "course": "Science 7",
+        "average": 93.1,
+        "change_7_days": 0.5
+      },
+      {
+        "course": "Social Studies 7",
+        "average": 84.8,
+        "change_7_days": 0.4
+      }
+    ],
+    "grade_moves": [
+      {
+        "course": "English Language Arts 7",
+        "from": 80.5,
+        "to": 77.1,
+        "change": -3.4
+      }
+    ],
+    "new_missing": [
+      {
+        "assignment_id": 23,
+        "title": "Reading Response Week 5",
+        "course": "English Language Arts 7",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-10-07T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 29,
+        "title": "Vocabulary Week 5",
+        "course": "English Language Arts 7",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-10-07T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    ],
+    "still_missing_count": 4,
+    "new_late": [],
+    "late_count": 2,
+    "tests_graded": [
+      {
+        "assignment_id": 57,
+        "title": "Unit 3 Test: Proportional Relationships",
+        "course": "Math 7",
+        "category": "Tests and Quizzes",
+        "kind": "test",
+        "due_at": "2026-10-11T23:59:00-05:00",
+        "status": "graded",
+        "score": 50,
+        "max_points": 100,
+        "percent": 50.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 64,
+        "title": "Quiz: Figurative Language",
+        "course": "English Language Arts 7",
+        "category": "Assessments",
+        "kind": "test",
+        "due_at": "2026-10-09T23:59:00-05:00",
+        "status": "graded",
+        "score": 88,
+        "max_points": 100,
+        "percent": 88.0,
+        "late": false,
+        "teacher_comment": "Strong analysis.",
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 68,
+        "title": "Quiz: Ecosystems",
+        "course": "Science 7",
+        "category": "Tests",
+        "kind": "test",
+        "due_at": "2026-10-09T23:59:00-05:00",
+        "status": "graded",
+        "score": 94,
+        "max_points": 100,
+        "percent": 94.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    ],
+    "new_weak_topics": [
+      {
+        "topic": "Dividing fractions",
+        "courses": [
+          "Math 7"
+        ],
+        "assignment_count": 3,
+        "points_lost": 45
+      },
+      {
+        "topic": "Fraction word problems",
+        "courses": [
+          "Math 7"
+        ],
+        "assignment_count": 3,
+        "points_lost": 30
+      }
+    ],
+    "all_weak_topics": [
+      "Adding fractions",
+      "Dividing fractions",
+      "Fraction word problems"
+    ],
+    "upcoming_tests": [
+      {
+        "assignment_id": 72,
+        "title": "Quiz 4: Percent",
+        "course": "Math 7",
+        "category": "Tests and Quizzes",
+        "kind": "test",
+        "due_at": "2026-10-18T23:59:00-05:00",
+        "status": "upcoming",
+        "score": null,
+        "max_points": 100,
+        "percent": null,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 74,
+        "title": "Test: Energy Flow",
+        "course": "Science 7",
+        "category": "Tests",
+        "kind": "test",
+        "due_at": "2026-10-20T23:59:00-05:00",
+        "status": "upcoming",
+        "score": null,
+        "max_points": 100,
+        "percent": null,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    ],
+    "thresholds": {
+      "weekly_grade_move": 3
+    }
+  },
+  "alert_candidates": [
+    {
+      "rule": "missing_work",
+      "dedupe_key": "missing:23",
+      "facts": {
+        "assignment_id": 23,
+        "title": "Reading Response Week 5",
+        "course": "English Language Arts 7",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-10-07T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    },
+    {
+      "rule": "missing_work",
+      "dedupe_key": "missing:29",
+      "facts": {
+        "assignment_id": 29,
+        "title": "Vocabulary Week 5",
+        "course": "English Language Arts 7",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-10-07T23:59:00-05:00",
+        "status": "missing",
+        "score": null,
+        "max_points": 10,
+        "percent": 0.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    },
+    {
+      "rule": "low_test_score",
+      "dedupe_key": "low_test:57",
+      "facts": {
+        "assignment_id": 57,
+        "title": "Unit 3 Test: Proportional Relationships",
+        "course": "Math 7",
+        "category": "Tests and Quizzes",
+        "kind": "test",
+        "due_at": "2026-10-11T23:59:00-05:00",
+        "status": "graded",
+        "score": 50,
+        "max_points": 100,
+        "percent": 50.0,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology",
+        "threshold": 60
+      }
+    },
+    {
+      "rule": "new_weak_topic",
+      "dedupe_key": "weak_topic:adding fractions",
+      "facts": {
+        "topic": "Adding fractions",
+        "courses": [
+          "Math 7"
+        ],
+        "assignment_count": 3,
+        "points_lost": 45,
+        "examples": [
+          {
+            "assignment_id": 43,
+            "assignment": "Quiz 1: Adding and Subtracting Fractions",
+            "course": "Math 7",
+            "question": "2/3 + 1/4 = ?",
+            "student_answer": "3/7",
+            "teacher_comment": "Find a common denominator first.",
+            "points_lost": 15,
+            "points_possible": 15
+          },
+          {
+            "assignment_id": 46,
+            "assignment": "Unit 2 Test: Rational Numbers",
+            "course": "Math 7",
+            "question": "2/3 + 1/4 = ?",
+            "student_answer": "3/7",
+            "teacher_comment": "Find a common denominator first.",
+            "points_lost": 15,
+            "points_possible": 15
+          },
+          {
+            "assignment_id": 53,
+            "assignment": "Quiz 3: Multiplying and Dividing Fractions",
+            "course": "Math 7",
+            "question": "2/3 + 1/4 = ?",
+            "student_answer": "3/7",
+            "teacher_comment": "Find a common denominator first.",
+            "points_lost": 15,
+            "points_possible": 15
+          }
+        ]
+      }
+    },
+    {
+      "rule": "new_weak_topic",
+      "dedupe_key": "weak_topic:dividing fractions",
+      "facts": {
+        "topic": "Dividing fractions",
+        "courses": [
+          "Math 7"
+        ],
+        "assignment_count": 3,
+        "points_lost": 45,
+        "examples": [
+          {
+            "assignment_id": 46,
+            "assignment": "Unit 2 Test: Rational Numbers",
+            "course": "Math 7",
+            "question": "3/4 ÷ 1/2 = ?",
+            "student_answer": "3/8",
+            "teacher_comment": "Keep, change, flip: multiply by the reciprocal.",
+            "points_lost": 15,
+            "points_possible": 15
+          },
+          {
+            "assignment_id": 53,
+            "assignment": "Quiz 3: Multiplying and Dividing Fractions",
+            "course": "Math 7",
+            "question": "3/4 ÷ 1/2 = ?",
+            "student_answer": "3/8",
+            "teacher_comment": "Keep, change, flip: multiply by the reciprocal.",
+            "points_lost": 15,
+            "points_possible": 15
+          },
+          {
+            "assignment_id": 57,
+            "assignment": "Unit 3 Test: Proportional Relationships",
+            "course": "Math 7",
+            "question": "3/4 ÷ 1/2 = ?",
+            "student_answer": "3/8",
+            "teacher_comment": "Keep, change, flip: multiply by the reciprocal.",
+            "points_lost": 15,
+            "points_possible": 15
+          }
+        ]
+      }
+    },
+    {
+      "rule": "new_weak_topic",
+      "dedupe_key": "weak_topic:fraction word problems",
+      "facts": {
+        "topic": "Fraction word problems",
+        "courses": [
+          "Math 7"
+        ],
+        "assignment_count": 3,
+        "points_lost": 30,
+        "examples": [
+          {
+            "assignment_id": 50,
+            "assignment": "Quiz 2: Ratios",
+            "course": "Math 7",
+            "question": "A recipe uses 2/3 cup of flour per batch. How much for 4 1/2 batches?",
+            "student_answer": "6 2/3",
+            "teacher_comment": "Convert the mixed number first.",
+            "points_lost": 10,
+            "points_possible": 15
+          },
+          {
+            "assignment_id": 53,
+            "assignment": "Quiz 3: Multiplying and Dividing Fractions",
+            "course": "Math 7",
+            "question": "A recipe uses 2/3 cup of flour per batch. How much for 4 1/2 batches?",
+            "student_answer": "6 2/3",
+            "teacher_comment": "Convert the mixed number first.",
+            "points_lost": 10,
+            "points_possible": 15
+          },
+          {
+            "assignment_id": 57,
+            "assignment": "Unit 3 Test: Proportional Relationships",
+            "course": "Math 7",
+            "question": "A recipe uses 2/3 cup of flour per batch. How much for 4 1/2 batches?",
+            "student_answer": "6 2/3",
+            "teacher_comment": "Convert the mixed number first.",
+            "points_lost": 10,
+            "points_possible": 15
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "now": "2026-10-15T16:00:00-05:00",
+  "overview": {
+    "as_of": "2026-10-15T16:00:00-05:00",
+    "courses": [
+      {
+        "course_id": 1,
+        "title": "Algebra I",
+        "average": null,
+        "average_source": null,
+        "official_grade_label": null,
+        "calculated_average": null,
+        "average_7_days_ago": null,
+        "average_14_days_ago": null,
+        "change_7_days": null,
+        "change_14_days": null,
+        "missing_count": 0,
+        "late_count": 0,
+        "awaiting_grade_count": 1
+      },
+      {
+        "course_id": 6,
+        "title": "Biology",
+        "average": null,
+        "average_source": null,
+        "official_grade_label": null,
+        "calculated_average": null,
+        "average_7_days_ago": null,
+        "average_14_days_ago": null,
+        "change_7_days": null,
+        "change_14_days": null,
+        "missing_count": 0,
+        "late_count": 0,
+        "awaiting_grade_count": 0
+      },
+      {
+        "course_id": 11,
+        "title": "English I",
+        "average": null,
+        "average_source": null,
+        "official_grade_label": null,
+        "calculated_average": null,
+        "average_7_days_ago": null,
+        "average_14_days_ago": null,
+        "change_7_days": null,
+        "change_14_days": null,
+        "missing_count": 0,
+        "late_count": 0,
+        "awaiting_grade_count": 0
+      }
+    ],
+    "missing": [],
+    "late": [],
+    "upcoming": [
+      {
+        "assignment_id": 4,
+        "title": "Algebra I Syllabus Signature",
+        "course": "Algebra I",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-10-17T23:59:00-05:00",
+        "status": "upcoming",
+        "score": null,
+        "max_points": 10,
+        "percent": null,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 5,
+        "title": "Algebra I Diagnostic",
+        "course": "Algebra I",
+        "category": "Tests",
+        "kind": "test",
+        "due_at": "2026-10-21T23:59:00-05:00",
+        "status": "upcoming",
+        "score": null,
+        "max_points": 100,
+        "percent": null,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 9,
+        "title": "Biology Syllabus Signature",
+        "course": "Biology",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-10-17T23:59:00-05:00",
+        "status": "upcoming",
+        "score": null,
+        "max_points": 10,
+        "percent": null,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 10,
+        "title": "Biology Diagnostic",
+        "course": "Biology",
+        "category": "Tests",
+        "kind": "test",
+        "due_at": "2026-10-21T23:59:00-05:00",
+        "status": "upcoming",
+        "score": null,
+        "max_points": 100,
+        "percent": null,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 14,
+        "title": "English I Syllabus Signature",
+        "course": "English I",
+        "category": "Homework",
+        "kind": "homework",
+        "due_at": "2026-10-17T23:59:00-05:00",
+        "status": "upcoming",
+        "score": null,
+        "max_points": 10,
+        "percent": null,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 15,
+        "title": "English I Diagnostic",
+        "course": "English I",
+        "category": "Tests",
+        "kind": "test",
+        "due_at": "2026-10-21T23:59:00-05:00",
+        "status": "upcoming",
+        "score": null,
+        "max_points": 100,
+        "percent": null,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    ]
+  },
+  "gap": [],
+  "weak": {
+    "threshold": 3,
+    "unlabelled_marks": 0,
+    "unknown_marks": 0,
+    "topics": []
+  },
+  "cause": {
+    "cause": "on_track",
+    "suggestion": "No action needed right now.",
+    "courses_needing_attention": [],
+    "courses": [
+      {
+        "course_id": 1,
+        "course": "Algebra I",
+        "assignments_counted": 0,
+        "missing": 0,
+        "late": 0,
+        "missing_or_late_rate": null,
+        "completed_average": null,
+        "test_average": null,
+        "course_average": null,
+        "weak_topics": [],
+        "cause": "on_track",
+        "suggestion": "No action needed right now."
+      },
+      {
+        "course_id": 6,
+        "course": "Biology",
+        "assignments_counted": 0,
+        "missing": 0,
+        "late": 0,
+        "missing_or_late_rate": null,
+        "completed_average": null,
+        "test_average": null,
+        "course_average": null,
+        "weak_topics": [],
+        "cause": "on_track",
+        "suggestion": "No action needed right now."
+      },
+      {
+        "course_id": 11,
+        "course": "English I",
+        "assignments_counted": 0,
+        "missing": 0,
+        "late": 0,
+        "missing_or_late_rate": null,
+        "completed_average": null,
+        "test_average": null,
+        "course_average": null,
+        "weak_topics": [],
+        "cause": "on_track",
+        "suggestion": "No action needed right now."
+      }
+    ],
+    "thresholds": {
+      "effort_missing_rate": 0.2,
+      "effort_completed_avg": 75,
+      "on_time_rate": 0.9,
+      "low_score": 70,
+      "sudden_drop_points": 10
+    }
+  },
+  "weekly_changes": {
+    "period": {
+      "from": "2026-10-08T16:00:00-05:00",
+      "to": "2026-10-15T16:00:00-05:00"
+    },
+    "course_averages": [
+      {
+        "course": "Algebra I",
+        "average": null,
+        "change_7_days": null
+      },
+      {
+        "course": "Biology",
+        "average": null,
+        "change_7_days": null
+      },
+      {
+        "course": "English I",
+        "average": null,
+        "change_7_days": null
+      }
+    ],
+    "grade_moves": [],
+    "new_missing": [],
+    "still_missing_count": 0,
+    "new_late": [],
+    "late_count": 0,
+    "tests_graded": [],
+    "new_weak_topics": [],
+    "all_weak_topics": [],
+    "upcoming_tests": [
+      {
+        "assignment_id": 5,
+        "title": "Algebra I Diagnostic",
+        "course": "Algebra I",
+        "category": "Tests",
+        "kind": "test",
+        "due_at": "2026-10-21T23:59:00-05:00",
+        "status": "upcoming",
+        "score": null,
+        "max_points": 100,
+        "percent": null,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 10,
+        "title": "Biology Diagnostic",
+        "course": "Biology",
+        "category": "Tests",
+        "kind": "test",
+        "due_at": "2026-10-21T23:59:00-05:00",
+        "status": "upcoming",
+        "score": null,
+        "max_points": 100,
+        "percent": null,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      },
+      {
+        "assignment_id": 15,
+        "title": "English I Diagnostic",
+        "course": "English I",
+        "category": "Tests",
+        "kind": "test",
+        "due_at": "2026-10-21T23:59:00-05:00",
+        "status": "upcoming",
+        "score": null,
+        "max_points": 100,
+        "percent": null,
+        "late": false,
+        "teacher_comment": null,
+        "source": "schoology"
+      }
+    ],
+    "thresholds": {
+      "weekly_grade_move": 3
+    }
+  },
+  "alert_candidates": []
+}
